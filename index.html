@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💼 Job Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💼 Job Search</h1>
+            <p>Find your dream job</p>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Search jobs by title or company...">
+            <select id="locationFilter">
+                <option value="">All Locations</option>
+                <option value="Remote">Remote</option>
+                <option value="New York">New York</option>
+                <option value="San Francisco">San Francisco</option>
+                <option value="London">London</option>
+                <option value="Bangalore">Bangalore</option>
+            </select>
+            <select id="typeFilter">
+                <option value="">All Types</option>
+                <option value="Full-time">Full-time</option>
+                <option value="Part-time">Part-time</option>
+                <option value="Contract">Contract</option>
+                <option value="Internship">Internship</option>
+            </select>
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="results-info">
+            <span id="resultsCount">0 jobs found</span>
+        </div>
+
+        <div class="jobs-grid" id="jobsGrid"></div>
+    </div>
+
+    <div class="modal" id="jobModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="jobDetails"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
